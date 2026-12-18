@@ -3,12 +3,12 @@
   <!-- Минималистичный баннер-заголовок -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=180&section=header&text=Andy%20(qlemsy)&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-  <!-- Анимированная строка с эффектом печати -->
+  <!-- 1. Печатающийся динамический текст -->
   <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=58A6FF&center=true&vCenter=true&width=480&lines=Software+%26+Web+Developer;Building+clean+and+minimalist+interfaces;Architecting+custom+game+systems;Cookies+help+me+work!+%F0%9F%8D%AA" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=58A6FF&center=true&vCenter=true&width=500&lines=Software+%26+Web+Developer;Building+clean+interfaces+%26+game+systems;Open-source+enthusiast;Cookies+help+me+work!+%F0%9F%8D%AA" alt="Typing SVG" />
   </p>
 
-  <!-- Социальные сети + Кнопка поддержки печеньем -->
+  <!-- Соцсети + Бейдж «Купи печеньку» -->
   <p align="center">
     <a href="https://t.me/andybtl"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
     <a href="https://x.com/Batyalaan"><img src="https://img.shields.io/badge/X_(Twitter)-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
@@ -44,6 +44,24 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=qlemsy&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_rank=true" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=qlemsy&theme=github_dark&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="48%" />
+</p>
+
+---
+
+### ✦ Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/qlemsy/qlemsy/output/github-contribution-grid-snake-dark.svg" alt="Snake Game" width="100%" />
+</p>
+
+---
+
+### ✦ Currently Listening
+
+<p align="center">
+  <a href="https://spotify.com">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qlemsy&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false" alt="Spotify Profile" />
+  </a>
 </p>
 
 ---
