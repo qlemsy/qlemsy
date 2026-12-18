@@ -3,18 +3,19 @@
   <!-- Минималистичный баннер-заголовок -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=180&section=header&text=Andy%20(qlemsy)&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" />
 
+  <!-- Анимированная строка с эффектом печати -->
   <p align="center">
-    <strong>Software & Web Developer</strong><br>
-    Crafting minimalist interfaces, game systems, and developer tools.
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=58A6FF&center=true&vCenter=true&width=480&lines=Software+%26+Web+Developer;Building+clean+and+minimalist+interfaces;Architecting+custom+game+systems;Cookies+help+me+work!+%F0%9F%8D%AA" alt="Typing SVG" />
   </p>
 
-  <!-- Социальные сети в аккуратном плоском стиле -->
+  <!-- Социальные сети + Кнопка поддержки печеньем -->
   <p align="center">
     <a href="https://t.me/andybtl"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
     <a href="https://x.com/Batyalaan"><img src="https://img.shields.io/badge/X_(Twitter)-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
     <a href="https://batalandrij.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=flat-square&logo=bluesky&logoColor=white" alt="Bluesky" /></a>
     <a href="https://reddit.com/user/AndyBtl"><img src="https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit" /></a>
     <a href="mailto:batalandrij@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://buymeacoffee.com"><img src="https://img.shields.io/badge/Buy_Me_A_Cookie-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black" alt="Cookie" /></a>
   </p>
 
 </div>
@@ -41,8 +42,8 @@
 ### ✦ GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=qlemsy&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qlemsy&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" width="45%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=qlemsy&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_rank=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=qlemsy&theme=github_dark&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="48%" />
 </p>
 
 ---
