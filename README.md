@@ -15,8 +15,6 @@
     <a href="https://batalandrij.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=flat-square&logo=bluesky&logoColor=white" alt="Bluesky" /></a>
     <a href="https://reddit.com/user/AndyBtl"><img src="https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit" /></a>
     <a href="mailto:batalandrij@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://buymeacoffee.com"><img src="https://img.shields.io/badge/Buy_Me_A_Cookie-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black" alt="Cookie" /></a>
-  </p>
 
 </div>
 
